@@ -1,0 +1,30 @@
+<html>
+<head>
+    <title>best</title>
+</head>
+<body>
+    <table>
+        <table border="6" bgcolor="red">
+            <tr>
+            <th bgcolor="yellow" border="10">sports</th>
+            <th>male player</th>
+            <th>female player</th>
+            </tr>
+            <tr>
+                <td>cricket</td>
+                <td>virat kohli</td>
+                <td>harmanpreet kaur</td>
+            </tr>
+            <tr>
+                <td>football</td>
+                <td>ronaldo</td>
+                <td>aditi chauhan</td>
+            </tr>
+            <tr>
+                <td>hockey</td>
+                <td>mandeep singh</td>
+                <td>rani rampal</td>
+            </tr>
+        </table>
+    </body>
+    </html>
